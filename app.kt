@@ -6,5 +6,5 @@ class App {
 
 fun main() {
     val app = App()
-    app.greet("World")
+    app.greet("Worldd")
 }
